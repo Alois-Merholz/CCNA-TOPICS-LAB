@@ -81,7 +81,7 @@ Ce laboratoire a été conçu dès le départ comme un **fil rouge transversal C
 
 ---
 
-!(Topologie Packet Tracer)(CCNA-TOPICS-LAB.png)
+![Topologie Packet Tracer](CCNA-TOPICS-LAB.png)
 
 ---
 
