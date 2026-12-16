@@ -81,6 +81,10 @@ Ce laboratoire a été conçu dès le départ comme un **fil rouge transversal C
 
 ---
 
+!(Topologie Packet Tracer)(CCNA-TOPICS-LAB.png)
+
+---
+
 ## 🔑 Identifiants d'accès & entraînement
 
 Ce lab est prêt à être ouvert dans Packet Tracer pour tester des pannes, modifier des règles ou s'entraîner au dépannage CCNA :
